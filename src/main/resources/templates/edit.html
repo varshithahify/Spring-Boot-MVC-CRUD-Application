@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Edit Record</title>
+</head>
+<body>
+<div align="center">
+		<h1> Edit Record</h1>
+		<form action="/update" method="post">
+		<input type="hidden" name="id" th:value="${product.id}"> <br>
+		<input type="text" name="name"  th:value="${product.name}" placeholder="Enter Product name"><br>
+		<input type="text" name="brand"  th:value="${product.brand}"  placeholder="Enter Product brand"><br>
+		
+		<input type="text" name="description"   th:value="${product.description}" placeholder="Enter Product description"><br>
+		
+		<input type="text" name="imageLink"  th:value="${product.imageLink}"  placeholder="Enter Product imageLink"><br>
+		
+		<input type="text" name="price"  th:value="${product.price}"  placeholder="Enter Product price"><br>
+		
+		<input type="text" name="stock"  th:value="${product.stock}"  placeholder="Enter Product stock"><br>
+		
+		<input type="text" name="category"  th:value="${product.category}"  placeholder="Enter Product category"><br>
+		
+<button>Update</button><br>
+		
+		</form>
+		<br><a href="/fetch"><button>Back</button></a><br>
+
+</body>
+</html>
